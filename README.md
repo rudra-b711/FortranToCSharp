@@ -40,8 +40,7 @@ The **Fortran to C# (.NET Framework 4.8) Converter** translates legacy and moder
 
 ## 3. Single File / Live Converter Guide
 
-![Single File Live Converter tab showing free-form Fortran module converted to C#](<img width="1240" height="780" alt="image" src="https://github.com/user-attachments/assets/bbd1c448-5bd8-45f9-b16c-f03d6b43b7dd" />
-)
+![Single File Live Converter tab showing free-form Fortran module converted to C#](https://github.com/user-attachments/assets/bbd1c448-5bd8-45f9-b16c-f03d6b43b7dd)
 
 ### Step-by-Step
 
@@ -64,8 +63,7 @@ The **Fortran to C# (.NET Framework 4.8) Converter** translates legacy and moder
 
 When converting fixed-form legacy `.f` / `.for` routines with `C` comments in column 1 and continuation symbols in column 6, enable **Fixed-form (.f / .for)**:
 
-![Single File Live Converter with Fixed-form Fortran 77 and Map REAL to float enabled](<img width="1240" height="780" alt="image" src="https://github.com/user-attachments/assets/ec3a3200-6bf8-4a2b-93ce-07de691c53ac" />
-)
+![Single File Live Converter with Fixed-form Fortran 77 and Map REAL to float enabled](https://github.com/user-attachments/assets/ec3a3200-6bf8-4a2b-93ce-07de691c53ac)
 
 ---
 
@@ -73,8 +71,7 @@ When converting fixed-form legacy `.f` / `.for` routines with `C` comments in co
 
 Switch to the **Batch Folder Converter (Multi-Module)** tab when converting a folder or multi-project Fortran repository.
 
-![Batch Folder Converter tab configured before running conversion](<img width="1240" height="780" alt="image" src="https://github.com/user-attachments/assets/895fa210-4120-4998-ae28-2368e45d4420" />
-)
+![Batch Folder Converter tab configured before running conversion](https://github.com/user-attachments/assets/895fa210-4120-4998-ae28-2368e45d4420)
 
 ### Step-by-Step
 
@@ -91,8 +88,7 @@ Switch to the **Batch Folder Converter (Multi-Module)** tab when converting a fo
    - Click **Open Compile Report** to open `CompileReport.txt` and review build status, error codes, and warnings.
    - Click **Open Output Folder** to open the generated `.cs` files and `.csproj` in Windows Explorer.
 
-![Batch Folder Converter tab showing a completed 2-pass conversion and 0-error dotnet build](<img width="1240" height="780" alt="image" src="https://github.com/user-attachments/assets/57111bcc-8b62-46c4-9fab-e96e415b1acb" />
-)
+![Batch Folder Converter tab showing a completed 2-pass conversion and 0-error dotnet build](https://github.com/user-attachments/assets/57111bcc-8b62-46c4-9fab-e96e415b1acb)
 
 ---
 
